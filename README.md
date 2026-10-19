@@ -13,8 +13,8 @@
 
 ### 👨‍💻 About Me
 
-- 💼 I'm currently working as a **[Your Current Position]** at **[Your Company/Freelance]**.
-- 🌱 I’m currently learning/enhancing my skills in **[Your Latest Skill, e.g., Next.js, Cloud Computing, etc.]**.
+- 💼 I'm currently working as a **Software Engineer** at **AdvantekWMS**.
+- 🌱 I’m currently learning/enhancing my skills in **Software Industry**.
 - 🎓 As a CS student and Software Engineer, I'm constantly exploring new technologies to build scalable web applications.
 - 💬 Ask me about: **JavaScript, Angular, .NET**, or anything related to full-stack web development.
 - ⚡ Fun Fact: I'm a massive coffee enthusiast! ☕ My perfect day starts and ends with a fresh cup of coffee.
