@@ -1,5 +1,13 @@
 <h1 align="center">Islam Atef</h1>
 <h3 align="center">Software Engineer | Full-Stack Development</h3>
+
+<img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" alt="Coding GIF">
+
+<p align="left">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineer;Full-stack+Web+Developer;Always+learning+new+things&font=Fira+Code&width=440&height=45&color=f75c7e&size=22" alt="Animated typing banner">
+  </a>
+</p>
 <p align="center"><a href="https://www.linkedin.com/in/islam-atef-0b64a91a7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a></p>
 
 ## About me
